@@ -1734,3 +1734,9 @@ html { scroll-behavior: smooth; }
 .rs-more { margin: 2em 0 0 0; text-align: right; }
 .rs-more a { font-weight: 600; text-decoration: none; color: #1B9772; }
 .rs-more a:hover { text-decoration: underline; }
+
+/* Teaching: tabla Lecture Notes */
+.ln-table th:nth-child(1) { width: 13%; }
+.ln-table th:nth-child(2) { width: auto; }
+.ln-table th:nth-child(3) { width: 12%; }
+.ln-table th:nth-child(4) { width: 15%; }
